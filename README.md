@@ -1,6 +1,7 @@
 ## 📖 Citation
+## 📄 Paper
 
-If you use this code, please cite:
+If you use this work, please cite our paper:
 
 ```bibtex
 @inproceedings{Sharma2025ParaX,
