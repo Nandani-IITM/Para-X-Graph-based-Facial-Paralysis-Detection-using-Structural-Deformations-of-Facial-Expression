@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Para-X: Graph-based Facial Paralysis Detection using Structural Deformations of Facial Expression"
+authors:
+  - family-names: Sharma
+    given-names: Nandani
+  - family-names: Kajal
+  - family-names: Singh
+    given-names: Dinesh
+date-released: 2025-06
+conference:
+  name: "International Joint Conference on Neural Networks (IJCNN)"
+  location: "Rome, Italy"
+type: conference-paper
+year: 2025
+message: "If you use this work, please cite it as below."
